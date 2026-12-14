@@ -2,6 +2,8 @@
 
 LangChain retrievers for Chiro, the [Achiral Memory API](https://achiral.ai/memory-api). Each retriever calls the [`@achiral/chiro`](https://www.npmjs.com/package/@achiral/chiro) SDK and returns LangChain `Document` objects. This package stores nothing itself.
 
+[Achiral](https://achiral.ai) is ACT-R-inspired, non-deterministic, multiplayer memory for teams of people and agents.
+
 ## Status
 
 Prepared as a demand-gated adapter. Do not publish until users ask for LangChain support or a real integration proves that this package removes meaningful boilerplate.
@@ -54,3 +56,10 @@ const passages = await history.invoke("launch date");
 It also takes `not`, `after`, `before`, `exclude` and `source`, passed through to `history.retrieve`. `limit` is 1 to 3, and the server returns 1 when you leave it out. Each document's `pageContent` is the matching passage and `id` is its history `ref`. Pass that `ref` to `client.history.window()` to read around it. A match the server has already placed in context comes back without text, so the retriever leaves it out.
 
 History answers only when the environment's owner has left history retrieval on, which is the default.
+
+## Related
+
+- [`@achiral/chiro`](https://www.npmjs.com/package/@achiral/chiro): the TypeScript SDK for the Memory API
+- [`@achiral/chiro-llamaindex`](https://www.npmjs.com/package/@achiral/chiro-llamaindex): LlamaIndex.TS retrievers
+- [`@achiral/chiro-vercel-ai`](https://www.npmjs.com/package/@achiral/chiro-vercel-ai): Vercel AI SDK tools and helpers
+- [Memory API](https://achiral.ai/memory-api) and [achiral.ai](https://achiral.ai)
