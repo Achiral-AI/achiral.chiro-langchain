@@ -4,10 +4,6 @@ LangChain retrievers for Chiro, the [Achiral Memory API](https://achiral.ai/memo
 
 [Achiral](https://achiral.ai) is ACT-R-inspired, non-deterministic, multiplayer memory for teams of people and agents.
 
-## Status
-
-Prepared as a demand-gated adapter. Do not publish until users ask for LangChain support or a real integration proves that this package removes meaningful boilerplate.
-
 ## Install
 
 ```bash
